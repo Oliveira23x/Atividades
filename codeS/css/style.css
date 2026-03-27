@@ -1,0 +1,180 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI';
+}
+
+body {
+  background: #f5f7fa;
+  color: #333;
+}
+
+/* HEADER */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+  background: #1e3a5f;
+  color: white;
+}
+
+.logo-area {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.logo-area img {
+  width: 100px;
+}
+
+.btn-cadastro {
+  background: #ff7a2f;
+  border: none;
+  padding: 8px 12px;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* HERO */
+.hero {
+  background: linear-gradient(135deg, #1e3a5f, #2d5d8f);
+  color: white;
+  padding: 30px 20px;
+  text-align: left;
+}
+
+.hero h1 {
+  font-size: 22px;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.buttons {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.btn-primary {
+  background: #ff7a2f;
+  border: none;
+  padding: 10px;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn-secondary {
+  background: transparent;
+  border: 1px solid white;
+  padding: 10px;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.hero-img {
+  width: 100%;
+  max-width: 200px;
+  margin-top: 10px;
+}
+
+/* BENEFITS */
+.benefits {
+  padding: 20px;
+}
+
+.benefits h2 {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+}
+
+.card {
+  background: white;
+  padding: 15px;
+  margin-bottom: 12px;
+  border-radius: 6px;
+  box-shadow: 0 4px 4px rgba(0,0,0,0.08);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.card h3 {
+  font-size: 16px;
+  margin-bottom: 5px;
+}
+
+/* TESTIMONIAL */
+.testimonial {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.testimonial-card {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.testimonial-card img {
+  width: 60px;
+  border-radius: 50%;
+  margin-bottom: 10px;
+}
+
+/* FOOTER */
+.footer {
+  background: #1e3a5f;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+.footer .links {
+  margin: 10px 0;
+}
+
+.footer a {
+  color: white;
+  margin: 0 8px;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.copy {
+  font-size: 12px;
+  opacity: 0.7;
+}
+
+.social {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin: 15px 0;
+}
+
+
+
+.social img {
+  width: 35px;
+  height: 35px;
+  object-fit: cover;
+  filter: brightness(0) invert(1);
+}
+
+
